@@ -1,3 +1,10 @@
+New resource from Anatol:
+
+https://github.com/reactjs/redux/blob/master/docs/recipes/WritingTests.md
+
+----------
+
+
 Unit Testing a Redux App
 https://www.codementor.io/reactjs/tutorial/redux-unit-test-mocha-mocking
 
